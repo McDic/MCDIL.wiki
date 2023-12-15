@@ -1,1 +1,0 @@
-The Wiki will be changed by Github Actions automatically.
